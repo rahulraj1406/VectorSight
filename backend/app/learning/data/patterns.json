@@ -1,0 +1,203 @@
+[
+  {
+    "id": "p001",
+    "condition": "0px nearest-neighbor distance on many pairs",
+    "insight": "Elements at 0px distance are touching or overlapping — they form continuous visual surfaces. This construction uses stacked shapes for shading, gradient simulation, or color regions rather than discrete separate parts. Read the stacking tree to see layering order.",
+    "confidence": 0.85,
+    "times_confirmed": 1,
+    "times_contradicted": 0,
+    "tags": [
+      "organic"
+    ],
+    "source_svg_hash": ""
+  },
+  {
+    "id": "p002",
+    "condition": "concentric groups of 2-3 elements",
+    "insight": "Concentric groups (elements sharing a center) are multi-ring constructions — a detail feature built from layered shapes. Their position relative to the largest containing element and their size tier determine their structural role.",
+    "confidence": 0.95,
+    "times_confirmed": 4,
+    "times_contradicted": 0,
+    "tags": [
+      "circular"
+    ],
+    "source_svg_hash": ""
+  },
+  {
+    "id": "p003",
+    "condition": "deep nesting (3+ containment levels), 40+ elements",
+    "insight": "Deep nesting with many elements indicates hierarchical assembly — large shapes contain medium shapes which contain small shapes. Analyze the stacking tree level by level rather than element by element. Each nesting level represents a different construction layer.",
+    "confidence": 0.85,
+    "times_confirmed": 1,
+    "times_contradicted": 0,
+    "tags": [
+      "organic"
+    ],
+    "source_svg_hash": ""
+  },
+  {
+    "id": "p004",
+    "condition": "high overlap count (IoU > 0.3 in 10+ pairs)",
+    "insight": "Dense overlapping means shapes are stacked on top of each other — layered construction building up regions. The stacking tree reveals the layering order. Don't interpret each shape independently — they combine to form composite regions.",
+    "confidence": 0.8,
+    "times_confirmed": 1,
+    "times_contradicted": 0,
+    "tags": [
+      "organic"
+    ],
+    "source_svg_hash": ""
+  },
+  {
+    "id": "p005",
+    "condition": "one dominant spatial cluster + smaller satellite clusters",
+    "insight": "When one cluster contains most elements and smaller clusters sit at edges, the dominant cluster is the main mass. Satellite clusters are extensions or separate sub-assemblies. Analyze each cluster's internal structure independently, then consider how they connect.",
+    "confidence": 0.8,
+    "times_confirmed": 1,
+    "times_contradicted": 0,
+    "tags": [
+      "organic"
+    ],
+    "source_svg_hash": ""
+  },
+  {
+    "id": "p006",
+    "condition": "symmetry pairs present but moderate score (0.4-0.7)",
+    "insight": "Moderate symmetry with defined mirror pairs means some elements are mirrored across an axis while the overall composition is not symmetric. The paired elements share structural function. Elements ON the axis (unpaired) are typically central features.",
+    "confidence": 0.8,
+    "times_confirmed": 1,
+    "times_contradicted": 0,
+    "tags": [
+      "organic"
+    ],
+    "source_svg_hash": ""
+  },
+  {
+    "id": "p007",
+    "condition": "large non-convex element (convexity < 0.6) with high area",
+    "insight": "A large element with low convexity has distinct sub-parts — concavities divide it into regions. The convex hull ratio tells you how much branching or indentation exists. Combined with the element's position relative to the main mass, this reveals the overall structural topology.",
+    "confidence": 0.8,
+    "times_confirmed": 1,
+    "times_contradicted": 0,
+    "tags": [
+      "organic"
+    ],
+    "source_svg_hash": ""
+  },
+  {
+    "id": "p008",
+    "condition": "positive space grid shows curved, non-rectangular silhouette",
+    "insight": "Read the positive space grid as a low-resolution thumbnail. Trace the boundary between X and dot — that is the silhouette outline. Curved non-rectangular boundaries indicate non-geometric construction. The grid shape is often more informative than individual element properties.",
+    "confidence": 0.9,
+    "times_confirmed": 1,
+    "times_contradicted": 0,
+    "tags": [
+      "organic"
+    ],
+    "source_svg_hash": ""
+  },
+  {
+    "id": "p009",
+    "condition": "fill percentage < 15% despite many elements",
+    "insight": "Low fill percentage with many elements means stroke-based or outline-only rendering. The shapes exist as boundaries, not as filled regions. The visual result may appear solid to a viewer but the SVG construction uses outlines. Don't confuse SVG rendering technique with visual appearance.",
+    "confidence": 0.95,
+    "times_confirmed": 4,
+    "times_contradicted": 0,
+    "tags": [
+      "circular"
+    ],
+    "source_svg_hash": ""
+  },
+  {
+    "id": "p010",
+    "condition": "strong symmetry (score > 0.85) with few elements (< 10)",
+    "insight": "High bilateral symmetry with few elements indicates intentional geometric construction — likely a designed symbol, icon, or simple illustration. The symmetry axis and paired elements define the compositional structure directly.",
+    "confidence": 0.95,
+    "times_confirmed": 4,
+    "times_contradicted": 0,
+    "tags": [
+      "circular"
+    ],
+    "source_svg_hash": ""
+  },
+  {
+    "id": "vc011",
+    "condition": "single element with circularity=1.00, convexity=1.00, aspect_ratio=1.00, corners=12, centered in canvas, stroke-rendered, 8% fill (from: A simple circle rendered as a black stroke outline)",
+    "insight": "This is a canonical minimal geometric UI icon — the unfilled stroked circle. Used for selection toggles, radio buttons, loading spinners (as a base), or generic placeholder graphics. The perfect metrics and centered placement indicate tool-generated or design-system precision.",
+    "confidence": 0.75,
+    "times_confirmed": 1,
+    "times_contradicted": 0,
+    "tags": [
+      "geometric_ui_icon",
+      "minimal_stroke",
+      "functional_design",
+      "centered_symmetric",
+      "canonical_circle"
+    ],
+    "source_svg_hash": "edad620b041d"
+  },
+  {
+    "id": "vc012",
+    "condition": "aspect_ratio=1.00 and circularity=1.00 and convexity=1.00 and corners=12 together (from: A simple circle rendered as a black stroke outline)",
+    "insight": "These three perfect scores (1.0) are mutually reinforcing markers of an idealized geometric circle, most commonly found in UI components. The corner count of 12 is diagnostic of cubic Bézier approximation (not visual polygonality). This cluster of metrics is a reliable pattern for distinguishing tool-generated geometric icons from hand-drawn or organic circles.",
+    "confidence": 0.75,
+    "times_confirmed": 1,
+    "times_contradicted": 0,
+    "tags": [
+      "metric_cluster",
+      "bezier_standard",
+      "tool_generated",
+      "geometric_primitive"
+    ],
+    "source_svg_hash": "edad620b041d"
+  },
+  {
+    "id": "vc013",
+    "condition": "circularity=1.00, convexity=1.00, aspect_ratio=1.00, corners=12, single element, centered, 8% fill, stroke-based rendering (from: A perfect circle rendered as a black stroke (outli)",
+    "insight": "This is a canonical geometric UI icon—a minimal, mathematically idealized circle used in interface design, potentially as a checkbox unchecked state, a radio button, a selection ring, or a decorative circular border",
+    "confidence": 0.75,
+    "times_confirmed": 1,
+    "times_contradicted": 0,
+    "tags": [
+      "ui-icon",
+      "geometric-primitive",
+      "stroke-rendered",
+      "centered-composition",
+      "canonical-circle",
+      "interaction-element"
+    ],
+    "source_svg_hash": "edad620b041d"
+  },
+  {
+    "id": "vc014",
+    "condition": "Perfect rotational symmetry (360°) combined with centered placement and low fill percentage (from: A perfect circle rendered as a black stroke (outli)",
+    "insight": "The visual system perceives this as a complete, closed form despite being a hollow outline. This is a perceptual completion phenomenon—the stroke traces a continuous loop that the eye follows as a unified boundary",
+    "confidence": 0.75,
+    "times_confirmed": 1,
+    "times_contradicted": 0,
+    "tags": [
+      "perceptual-closure",
+      "continuous-boundary",
+      "rotationally-symmetric",
+      "visual-completeness"
+    ],
+    "source_svg_hash": "edad620b041d"
+  },
+  {
+    "id": "vc015",
+    "condition": "Single element with circularity=1.00, convexity=1.00, aspect_ratio=1.00, 12 corners, centered placement, stroke-based rendering, 8% fill (from: A simple black circle outline (stroke) centered on)",
+    "insight": "This is a canonical functional UI icon—specifically a geometric circle ring used for selection states, radio buttons, decorative borders, or status indicators. The perfect metrics and minimal rendering are hallmarks of tool-generated geometric primitives.",
+    "confidence": 0.75,
+    "times_confirmed": 1,
+    "times_contradicted": 0,
+    "tags": [
+      "functional-ui-icon",
+      "geometric-primitive",
+      "stroke-based-circle",
+      "selection-ring",
+      "canonical-metrics",
+      "minimal-design",
+      "centered-placement"
+    ],
+    "source_svg_hash": "edad620b041d"
+  }
+]

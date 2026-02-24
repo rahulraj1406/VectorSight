@@ -1,0 +1,51 @@
+
+> frontend@0.1.0 dev
+> next dev
+
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /Users/rahulraj1406/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /Users/rahulraj1406/Downloads/VectorSight-master/frontend/package-lock.json
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.68.102:3000
+
+✓ Starting...
+✓ Ready in 639ms
+ GET / 200 in 480ms (compile: 279ms, render: 201ms)
+ GET /signup 200 in 54ms (compile: 38ms, render: 16ms)
+ GET /dashboard 200 in 70ms (compile: 30ms, render: 40ms)
+ GET /dashboard 200 in 20ms (compile: 1996µs, render: 18ms)
+ GET /workspace 200 in 256ms (compile: 249ms, render: 8ms)
+ GET /history 200 in 39ms (compile: 24ms, render: 14ms)
+ GET /workspace 200 in 20ms (compile: 5ms, render: 15ms)
+ POST /api/chat/stream 500 in 532ms (compile: 517ms, render: 15ms)
+ GET /workspace 200 in 724ms (compile: 61ms, render: 663ms)
+ GET /dashboard 200 in 33ms (compile: 6ms, render: 27ms)
+ GET /workspace 200 in 56ms (compile: 19ms, render: 36ms)
+ POST /api/modify 500 in 4.8s (compile: 14ms, render: 4.8s)
+ POST /api/modify 500 in 656ms (compile: 7ms, render: 650ms)
+ POST /api/chat/stream 200 in 312ms (compile: 8ms, render: 304ms)
+ GET /dashboard 200 in 60ms (compile: 25ms, render: 35ms)
+ GET /dashboard 200 in 35ms (compile: 3ms, render: 32ms)
+ GET /dashboard 200 in 86ms (compile: 4ms, render: 83ms)
+ GET /dashboard 200 in 45ms (compile: 5ms, render: 41ms)
+ GET / 200 in 67ms (compile: 7ms, render: 60ms)
+ GET / 200 in 70ms (compile: 9ms, render: 61ms)
+ GET / 200 in 25ms (compile: 3ms, render: 22ms)
+ GET /pricing 200 in 173ms (compile: 155ms, render: 18ms)
+ GET /about 200 in 83ms (compile: 53ms, render: 29ms)
+ GET /about 200 in 15ms (compile: 1161µs, render: 14ms)
+ GET / 200 in 25ms (compile: 4ms, render: 21ms)
+ GET / 200 in 26ms (compile: 5ms, render: 21ms)
+ GET /signup 200 in 23ms (compile: 6ms, render: 16ms)
+ GET /dashboard 200 in 40ms (compile: 5ms, render: 35ms)
+ GET /dashboard 200 in 16ms (compile: 1546µs, render: 14ms)
+ GET /workspace 200 in 22ms (compile: 7ms, render: 15ms)
+ GET /history 200 in 21ms (compile: 7ms, render: 14ms)
+ GET /workspace 200 in 8ms (compile: 1835µs, render: 6ms)
+ POST /api/modify 500 in 10.8s (compile: 7ms, render: 10.8s)
+ POST /api/modify 500 in 263ms (compile: 6ms, render: 257ms)
